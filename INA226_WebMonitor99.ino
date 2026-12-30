@@ -3,8 +3,8 @@
 #include <Wire.h>
 #include <WiFi.h>
 
-const char* ssid     = "Xiaomi_B81F";
-const char* password = "Ppp@123456";
+const char* ssid     = "  ";
+const char* password = "   ";
 
 WebServer server(80);
 INA226 ina(0x40);
